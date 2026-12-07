@@ -10,7 +10,7 @@
 ) 
 
 - [Summary](#summary)
-- [Single-nuclei RNA-seq data](#single-nuclei-rna-seq-data)
+- [Single-nucleus RNA-seq data](#single-nuclei-rna-seq-data)
   * [Preprocessing](#preprocessing)
   * [Analysis pipeline](#analysis-pipeline)
 - [Data and analysis](#data-and-analysis)
@@ -27,21 +27,21 @@ We summarize our main findings as follows:
 -	Selective, adult-onset ablation of PVNOT neurons in mice leads to hyperphagic obesity on a standard chow diet, which is correctable by pharmacological OT substitution.
 -	Mice devoid of PVNOT neurons fail to suppress food intake in response to CCK.
 -	CCK robustly induces electrophysiological and transcriptional modifications in PVNOT neurons of lean, but not diet-induced obese mice.
--	Chemogenetic activation of PVNOT neurons is sufficient to restore CCK-evoked hypophagia despite a high-fat high-sugar (HFHS) diet.
--	Rational combination of OTR and CCKAR agonism confers superior metabolic outcomes over respective mono agonist administration in diet-induced obese mice.
--	Intersecting subpopulations of hypothalamic OT neurons are co-regulated by CCKAR and κ-opioid receptors dependent on dietary context as revealed by single-nuclei RNA-seq.
+-	Chemogenetic activation of PVNOT neurons is sufficient to restore CCK-evoked hypophagia despite a high-fat, high-sugar (HFHS) diet.
+-	Rational combination of OTR and CCKAR agonism confers superior metabolic outcomes over respective mono-agonist administration in diet-induced obese mice.
+-	Intersecting subpopulations of hypothalamic OT neurons are co-regulated by CCKAR and κ-opioid receptors dependent on dietary context as revealed by single-nucleus RNA-seq.
 -	Enhanced κ-opioid tone constitutes a major mechanism restraining PVNOT neuronal activation by CCK under HFHS diet feeding.
 
-Our findings provide a deeper understanding of how peripheral and central satiation pathways converge, and how they are altered in disease states such as obesity. Moreover, we report new insights into the molecular heterogeneity of the OT system and its interactions with gut-hormone signaling, which we are sure will draw significant attention to and spur future lines of investigation.
+Our findings provide a deeper understanding of how peripheral and central satiation pathways converge, and how they are altered in disease states such as obesity. Moreover, we report new insights into the molecular heterogeneity of the OT system and its interactions with gut-hormone signaling, which we are sure will draw significant attention and spur future lines of investigation.
 
-## Single-nuclei RNA-seq data
+## Single-nucleus RNA-seq data
 
 ### Preprocessing
-Raw reads were aligned to mm10 and ERCC92 reference using STARa2.7.1a. PCR duplicates were removed using Picard tools v2.20.2 before building the count matrix using htseq-count v0.11.3
+Raw reads were aligned to the mm10 and ERCC92 references using STARa2.7.1a. PCR duplicates were removed using Picard tools v2.20.2 before building the count matrix using htseq-count v0.11.3
 
 ### Analysis Pipeline
 1. Filtering:
- - Nuclei are kept if 5-90% ERCC reads and at least 1000 genes are expressed.
+ - Nuclei are kept if they have 5-90% ERCC reads and at least 1000 genes are expressed.
  - We keep genes that are present in at least 1% of the population with at least 250 reads across nuclei
  - Nuclei with more than 7,000 are removed as well as nuclei with library sizes outside the range of 10,000-300,000
 2. Normalisation
@@ -49,15 +49,15 @@ Raw reads were aligned to mm10 and ERCC92 reference using STARa2.7.1a. PCR dupli
  - Per gene, the reads are divided by the length of the gene in kb
  - The library size normalization factor is defined as the sum of gene length-normalized counts divided by 10,000 times the ERCC size factor
  - Per nucleus, the reads are divided by the library size normalization factor
- - Additional filtering: removing nuclei with more than 50,000 gene length-normalized counts and removing technical replicates Matrix is log-transformed      and batch-correction is done using combat
+ - Additional filtering: removing nuclei with more than 50,000 gene length-normalized counts and removing technical replicates; the matrix is log-transformed,      and batch correction is done using combat
 
 3. Downstream analysis
  - Visualisation, clustering, and differential expression analysis using Scanpy functions
  - Cluster annotation based on differential expression and marker genes
- - Gene set enrichment analysis using package Gprofiler
+ - Gene set enrichment analysis using the package Gprofiler
  - Transcriptional variability is defined as the coefficient of variation calculated on log-transformed data
  - Co-expression of stem cell markers is addressed by calculating Jaccard distances between genes
- - Diffusion pseudo time is calculated on markers of zonation to establish an in-silico order of nuclei along the liver lobule based on their expression        profiles
+ - Diffusion pseudo-time is calculated on markers of zonation to establish an in-silico order of nuclei along the liver lobule based on their expression        profiles
 
 ## Data and analysis
 All the data required for the analysis are published in the reference articles. They will be soon deposited in the National Center for Biotechnology Information Gene Expression Omnibus (GEO) and are accessible through the GEO Series accession numbers:
@@ -66,7 +66,7 @@ All the data required for the analysis are published in the reference articles. 
 | Transcriptomics  | __`GSE...`__  | [RiboTag_RNAseq-analysis.ipynb](https://github.com/viktormiok/snRNAseq_RiboTagRNAseq-oxytocin/blob/main/RiboTag_RNAseq-analysis.ipynb) |
 | Singel-Nuclei RNA-Seq  | __`GSE...`__| [snRNAseq_analysis.ipynb](https://github.com/viktormiok/snRNAseq_RiboTagRNAseq-oxytocin/blob/main/snRNAseq_analysis.ipynb)  |
 
-To access one of the data sets for instance GSE78279 you need to run the code below. Unpacking the data requires tar and gunzip, which should already be available on most systems.
+To access one of the data sets, for instance GSE78279, you need to run the code below. Unpacking the data requires tar and gunzip, which should already be available on most systems.
 
 ```
 cd ../  #To get to the main GitHub repo folder
