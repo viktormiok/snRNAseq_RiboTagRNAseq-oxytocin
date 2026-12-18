@@ -66,7 +66,7 @@ All the data required for the analysis are published in the reference articles. 
 | Transcriptomics  | __`GSE...`__  | [RiboTag_RNAseq-analysis.ipynb](https://github.com/viktormiok/snRNAseq_RiboTagRNAseq-oxytocin/blob/main/RiboTag_RNAseq-analysis.ipynb) |
 | Singel-Nuclei RNA-Seq  | __`GSE...`__| [snRNAseq_analysis.ipynb](https://github.com/viktormiok/snRNAseq_RiboTagRNAseq-oxytocin/blob/main/snRNAseq_analysis.ipynb)  |
 
-To access one of the data sets, for instance GSE78279, you need to run the code below. Unpacking the data requires tar and gunzip, which should already be available on most systems.
+To access one of the datasets, for instance GSE78279, you need to run the code below. Unpacking the data requires tar and gunzip, which should already be available on most systems.
 
 ```
 cd ../  #To get to the main GitHub repo folder
@@ -86,7 +86,7 @@ __`snRNAseq_RiboTagRNAseq-oxytocin`__ is distributed under the GPL-3.0 License. 
 
 Publications related to __`snRNAseq_RiboTagRNAseq-oxytocin`__ include:
 
-- Gruber, T., Lechner F., Murat C., Contreras R.E., Sanchez-Quant E., Miok V., Makris K., Le Thuc O., Gonzales-Garcia I., García-Clave E., Althammer F., Krabichler Q., DeCamp L.M., Jones R.G., Lutter D., Williams R.H., Pfluger P.T., Mueller T.D., Woods S.C., Pospisilik J.A., Martinez-Jimenez C.P., Tschoep M.H., Grinevich V., Garcia-Caceres C. (2023), "[High-calorie diets uncouple hypothalamic oxytocin neurons from a gut-to-brain satiation pathway via κ-opioid signaling](https://www.cell.com/cell-reports/pdf/S2211-1247(23)01317-7.pdf)", **_Cell Reports_**, 42(10). 
+- Gruber, T., Lechner F., Murat C., Contreras R.E., Sanchez-Quant E., **_Miok V._**, Makris K., Le Thuc O., Gonzales-Garcia I., García-Clave E., Althammer F., Krabichler Q., DeCamp L.M., Jones R.G., Lutter D., Williams R.H., Pfluger P.T., Mueller T.D., Woods S.C., Pospisilik J.A., Martinez-Jimenez C.P., Tschoep M.H., Grinevich V., Garcia-Caceres C. (2023), "[High-calorie diets uncouple hypothalamic oxytocin neurons from a gut-to-brain satiation pathway via κ-opioid signaling](https://www.cell.com/cell-reports/pdf/S2211-1247(23)01317-7.pdf)", **_Cell Reports_**, 42(10). 
 
 - Gruber, T., Lechner F., Murat C., Contreras R.E., Sanchez-Quant E., Miok V., Le Thuc O., Gonzales-Garcia I., Williams R.H., Pfluger P.T., Mueller T.D., Woods S.C., Martinez-Jimenez C.P., Tschoep M.H., Grinevich V., Garcia-Caceres C. (2021), "[Coupling of oxytocin and cholecystokinin pathways in the hypothalamus is required for gut-to-brain homeostatic feeding control](https://www.biorxiv.org/content/10.1101/2022.07.20.500778v1.abstract)", **_bioRxiv_**, 4(1).
 
